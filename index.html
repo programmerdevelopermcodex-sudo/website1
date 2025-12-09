@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTools Hub - Online Programming Tools</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#1f2937',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <!-- Navigation -->
+    <nav class="bg-white dark:bg-gray-800 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-xl font-bold text-primary">DevTools Hub</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="index.html" class="text-gray-700 dark:text-gray-300 hover:text-primary">Home</a>
+                    <a href="pages/tools.html" class="text-gray-700 dark:text-gray-300 hover:text-primary">Tools</a>
+                    <a href="pages/blog.html" class="text-gray-700 dark:text-gray-300 hover:text-primary">Blog</a>
+                    <a href="pages/subscription.html" class="text-gray-700 dark:text-gray-300 hover:text-primary">Pricing</a>
+                    <a href="pages/dashboard.html" class="text-gray-700 dark:text-gray-300 hover:text-primary">Dashboard</a>
+                    <a href="pages/login.html" class="text-gray-700 dark:text-gray-300 hover:text-primary">Login</a>
+                    <button id="theme-toggle" class="p-2 rounded-md bg-gray-200 dark:bg-gray-700">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-blue-500 to-purple-600 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Welcome to DevTools Hub</h1>
+            <p class="text-xl md:text-2xl mb-8">Your one-stop destination for online programming tools with live execution</p>
+            <a href="pages/tools.html" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">Explore Tools</a>
+        </div>
+    </section>
+
+    <!-- Tools Grid -->
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Tools</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold mb-2">JSON Formatter</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Format and validate JSON data</p>
+                    <a href="pages/json-formatter.html" class="text-primary hover:underline">Try it now</a>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold mb-2">Code Runner</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Execute JavaScript code live</p>
+                    <a href="pages/code-runner.html" class="text-primary hover:underline">Try it now</a>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold mb-2">Image Compressor</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Compress images without losing quality</p>
+                    <a href="pages/image-compressor.html" class="text-primary hover:underline">Try it now</a>
+                </div>
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold mb-2">Text Encrypt/Decrypt</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-4">Encrypt and decrypt text using Caesar cipher</p>
+                    <a href="pages/text-encrypt.html" class="text-primary hover:underline">Try it now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 dark:bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2023 DevTools Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/darkmode.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
